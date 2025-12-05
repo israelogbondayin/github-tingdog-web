@@ -1,0 +1,47 @@
+.gradient-background{
+    background: linear-gradient(30deg,#00bfff,#ff4c68,#ef8172);
+    background-size: 180% 180%;
+    animation: gradient-animation 18s ease infinite;
+}
+
+.us{
+    border-radius: 50%;
+    object-position: center;
+}
+
+@keyframes gradient-animation {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+.circle{
+          height: 200px;
+          width: 200px;
+          border-radius: 50%;
+          align-items: center;
+
+}
+.text{
+text-align:center;
+}
+.him{
+    object-position: center;
+}
+
+footer{
+    background: linear-gradient(30deg,#00bfff,#ff4c68,#ef8172);
+    background-size: 180% 180%;
+    animation: gradient-animation 18s ease infinite;
+    height: 400px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.center{
+    align-items: center;
+}
